@@ -14,7 +14,7 @@
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![License-Restricted](https://img.shields.io/badge/License-Restricted-yellow?style=for-the-badge)
+![License-Proprietary](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
 
 An interactive, gamified web application designed to teach children the basics of Islam in a fun and engaging way. Built with Vanilla JavaScript, HTML, and CSS.
 
@@ -50,7 +50,11 @@ This project uses Vanilla JS, so no complex build step is required:
 
 ## 📄 License
 
-This project is under the **BSuite - Use As-Is Only License**. You are free to use the software as-is for personal and non-commercial purposes, but modifying, copying source code, reselling, or sublicensing is strictly forbidden. See the [LICENSE](LICENSE) file for details.
+This project is the personal property of **Bstudio136**. All rights reserved.
+
+You are welcome to **contribute to improving the project** (via pull requests, bug reports, or feature suggestions) exclusively through the official repository. 
+
+However, it is strictly forbidden to copy, modify for your own personal use, distribute, or sell this software (or any derivative work). See the [LICENSE](LICENSE) file for details.
 
 <br>
 <div align="center">
@@ -70,7 +74,7 @@ This project is under the **BSuite - Use As-Is Only License**. You are free to u
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![License-Restricted](https://img.shields.io/badge/License-Restricted-yellow?style=for-the-badge)
+![License-Proprietary](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
 
 Une application web éducative conçue pour apprendre les bases de l'islam aux enfants de manière ludique. Fonctionne entièrement hors ligne (une fois les fichiers téléchargés) et intègre des mécaniques de jeu.
 
@@ -103,7 +107,11 @@ Une application web éducative conçue pour apprendre les bases de l'islam aux e
 
 ## 📄 Licence
 
-Ce projet est sous **Licence BSuite - Use As-Is Only**. Vous êtes libre d'utiliser le logiciel tel quel à des fins personnelles et non commerciales, mais toute modification, copie de code source, revente ou sous-licence est strictement interdite. Consultez le fichier [LICENSE](LICENSE) pour plus de détails.
+Ce projet est la propriété personnelle de **Bstudio136**. Tous droits réservés.
+
+Vous êtes invités à **contribuer à l'amélioration du projet** (via des pull requests, rapports de bugs ou suggestions de fonctionnalités) exclusivement via le dépôt officiel. 
+
+Cependant, il est strictement interdit de copier, modifier pour votre usage personnel, distribuer ou vendre ce logiciel (ou toute œuvre dérivée). Consultez le fichier [LICENSE](LICENSE) pour plus de détails.
 
 <br>
 <div align="center">
@@ -123,7 +131,7 @@ Ce projet est sous **Licence BSuite - Use As-Is Only**. Vous êtes libre d'utili
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![License-Restricted](https://img.shields.io/badge/License-Restricted-yellow?style=for-the-badge)
+![License-Proprietary](https://img.shields.io/badge/License-Proprietary-red?style=for-the-badge)
 
 Çocuklara İslam'ın temellerini eğlenceli bir şekilde öğretmek için tasarlanmış, oyunlaştırılmış bir eğitim web uygulamasıdır. HTML, CSS ve Vanilla JavaScript ile geliştirilmiştir.
 
@@ -156,7 +164,11 @@ Ce projet est sous **Licence BSuite - Use As-Is Only**. Vous êtes libre d'utili
 
 ## 📄 Lisans
 
-Bu proje **BSuite - Use As-Is Only License** lisansı altındadır. Yazılımı olduğu gibi kişisel ve ticari olmayan amaçlarla kullanabilirsiniz; ancak kodu değiştirmek, kopyalamak, yeniden satmak veya alt lisanslamak kesinlikle yasaktır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
+Bu proje **Bstudio136**'nın kişisel mülkiyetindedir. Tüm hakları saklıdır.
+
+Yalnızca resmi depo aracılığıyla **projeyi geliştirmeye katkıda bulunmaya** (pull request'ler, hata raporları veya öneriler yoluyla) davetlisiniz.
+
+Ancak, bu yazılımı (veya herhangi bir türev çalışmayı) kopyalamak, kişisel kullanımınız için değiştirmek, dağıtmak veya satmak kesinlikle yasaktır. Ayrıntılar için [LICENSE](LICENSE) dosyasına bakın.
 
 <br>
 <div align="center">
